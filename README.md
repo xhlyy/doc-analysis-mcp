@@ -130,6 +130,10 @@ python -m unittest discover -s tests -v
 
 The test suite starts the server as a real subprocess and exercises initialization, tool discovery, resources, prompts, health checks, and Markdown document mapping.
 
+The GitHub Actions template is stored as `.github/ci.yml.example`. Move it to
+`.github/workflows/ci.yml` from a token/account that has permission to manage
+workflow files to enable automatic CI.
+
 ## Security and privacy
 
 - Files are read locally by the MCP server.

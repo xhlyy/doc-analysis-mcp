@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-analysis-mcp"
+version = "0.1.0"
+description = "Cross-agent MCP server for traceable document analysis"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "xhlyy" }]
+keywords = ["mcp", "agent", "document-analysis", "docx", "pptx", "xlsx", "skill"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Documentation",
+  "Topic :: Text Processing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+documents = [
+  "python-docx>=1.1",
+  "python-pptx>=0.6.23",
+  "openpyxl>=3.1",
+]
+
+[project.scripts]
+doc-analysis-mcp = "doc_analysis_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/xhlyy/doc-analysis-mcp"
+Repository = "https://github.com/xhlyy/doc-analysis-mcp"
+Issues = "https://github.com/xhlyy/doc-analysis-mcp/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+doc_analysis_mcp = [
+  "assets/*.md",
+  "assets/references/*.md",
+  "assets/scripts/*.py",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

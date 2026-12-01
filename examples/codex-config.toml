@@ -1,0 +1,3 @@
+[mcp_servers.doc_analysis]
+command = "doc-analysis-mcp"
+args = []
