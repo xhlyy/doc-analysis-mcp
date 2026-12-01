@@ -22,6 +22,9 @@ Python 3.9 or newer is required.
 python -m pip install -e ".[documents]"
 ```
 
+The prebuilt v0.1.0 wheel is available at
+[artifacts/doc_analysis_mcp-0.1.0-py3-none-any.whl](https://github.com/xhlyy/doc-analysis-mcp/raw/main/artifacts/doc_analysis_mcp-0.1.0-py3-none-any.whl).
+
 For plain Markdown/text-only use, the three document parser dependencies are optional:
 
 ```bash
